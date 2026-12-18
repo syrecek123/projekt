@@ -86,6 +86,8 @@ Základní bezpečnostní zásady, které by měly být v projektu jasně zmín�
 * Druhá spínaná větev vede z druhého kontaktu ke svítidlu č. 2 (nebo 2. části svítidla).
 * Vodiče `N` a `PE` jdou přímo na obě světla / obě větve.
 
+* <img width="1344" height="756" alt="f409d665-dae9-4e9a-850f-2010b0ffb4d4" src="https://github.com/user-attachments/assets/455b3782-a03a-4eec-83da-1956bc1c7557" />
+
 **Postup zapojení (řazení č. 5):**
 1. Přiveď fázi `L` na společnou svorku sériového vypínače (často označenou jako vstup / společný kontakt).
 2. Z prvního výstupního kontaktu vypínače veď vodič k prvnímu světlu (nebo první části svítidla).
@@ -106,6 +108,8 @@ Základní bezpečnostní zásady, které by měly být v projektu jasně zmín�
 * Na druhém střídavém vypínači vede ze společného kontaktu spínaná fáze ke svítidlu.
 * Vodiče `N` a `PE` jdou přímo ke svítidlu.
 
+* <img width="1344" height="756" alt="ebc60ca9-a5d6-4d43-a1ff-585d400f2504" src="https://github.com/user-attachments/assets/0bfccef2-105e-403c-8dab-ad4807a57a92" />
+
 **Postup zapojení (řazení č. 6):**
 1. Na prvním střídavém vypínači připoj přívodní fázi `L` na společný kontakt (označený typicky šipkou / `L` / společným kontaktem).
 2. Mezi prvním a druhým střídavým vypínačem natáhni dva propojovací vodiče (mezi jejich párovými kontakty).
@@ -124,6 +128,8 @@ Základní bezpečnostní zásady, které by měly být v projektu jasně zmín�
 * Krajní prvky obvodu jsou dva **střídavé vypínače (č. 6)** – na jednom je `L` na společném kontaktu, na druhém vede ze společného kontaktu vodič ke světlu.
 * Mezi tyto dva střídavé vypínače se vřadí **jeden (nebo více) křížový vypínač (č. 7)** – dva vodiče přicházející z prvního střídavého vypínače jdou na vstupní pár křížového vypínače a dva vodiče odcházející ke druhému střídavému vypínači jdou z výstupního páru.
 * `N` a `PE` jdou přímo ke svítidlu.
+
+* <img width="1344" height="756" alt="579da8f6-55e6-427e-916c-464f72c9e742" src="https://github.com/user-attachments/assets/564bb28f-2b12-4d57-bfab-e979c74e9e7e" />
 
 **Postup zapojení (řazení č. 7):**
 1. Zapoj krajní dva střídavé vypínače (č. 6) stejně jako u schodišťového zapojení – na prvním fáze `L` na společný kontakt, z druhého spínaná fáze ke světlu.
@@ -171,6 +177,4 @@ Zpracování projektu na GitHubu mi pomohlo rozdělit látku do přehledných ce
 
 ## 8. Citace a zdroje
 
-* Školní učebnice / přednášky k elektrotechnice a domovním elektroinstalacím *(doplň název, autora, rok)*
-* Technické katalogy a návody výrobců domovních přístrojů *(doplň konkrétní značku / dokumentaci)*
-* Česká technická normalizace – zásady bezpečnosti a značení vodičů *(doplň konkrétní normu, pokud ji použiješ)*
+Mým hlavním zdrojem byla AI, konkrétně Google Gemini. Pomohla mi udělat osnovu, vymyslet, co do projektu dát a co ne, připravila ilustrační obrázky schémat a celkově mi pomohla napsat text. Něco jsem samozřejmě musel upravit, protože se tam občas objevily chyby nebo nepřesnosti, ale celkově mi AI hodně pomohla.
