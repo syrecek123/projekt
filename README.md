@@ -5,8 +5,7 @@
 
 Domovní elektroinstalace není jen o tom, aby „světlo svítilo“. Správně navržený a zapojený světelný okruh rozhoduje o tom, zda je ovládání pohodlné, zda kabely nejsou zbytečně drahé a hlavně zda je provoz bezpečný pro každého, kdo v domě nebo bytě žije.
 
-V tomto školním projektu se zaměřuji na **domovní vypínače** (přesněji spínače pro světelné okruhy) a jejich zapojení. Projekt je připravený v prostředí **GitHubu**, aby měl přehlednou strukturu v Markdownu, umožňoval snadné sledování úprav v historii commitů a dával prostor pro přehledné tabulky i schémata zapojení.
-
+V tomto školním projektu se zaměřuji na **domovní vypínače** (přesněji spínače pro světelné okruhy) a jejich zapojení. 
 **Co v projektu najdeš:**
 * základní pojmy, princip spínání a přehled vodičů a řazení v tabulce,
 * zásady bezpečné práce s elektřinou,
