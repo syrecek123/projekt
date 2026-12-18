@@ -1,4 +1,4 @@
-# ne
+# ročníkový projekt
 # Vypínače a jejich zapojení v elektroinstalaci
 
 ## 1. Úvod
