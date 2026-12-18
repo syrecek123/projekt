@@ -6,6 +6,7 @@
 Domovní elektroinstalace není jen o tom, aby „světlo svítilo“. Správně navržený a zapojený světelný okruh rozhoduje o tom, zda je ovládání pohodlné, zda kabely nejsou zbytečně drahé a hlavně zda je provoz bezpečný pro každého, kdo v domě nebo bytě žije.
 
 V tomto školním projektu se zaměřuji na **domovní vypínače** (přesněji spínače pro světelné okruhy) a jejich zapojení. 
+
 **Co v projektu najdeš:**
 * základní pojmy, princip spínání a přehled vodičů a řazení v tabulce,
 * zásady bezpečné práce s elektřinou,
@@ -53,9 +54,6 @@ Základní bezpečnostní zásady, které by měly být v projektu jasně zmín�
 
 ## 4. Jednotlivé vypínače a jejich zapojení
 
-Pro přehled si v projektu u každého zapojení uveď:
-* **Schéma** (můžeš nakreslit v jednoduchém editoru nebo popsat uzly: `L`, `N`, `PE`, svorky vypínače, svítidlo).
-* **Postup zapojení krok za krokem** (logický postup na schématu / cvičném panelu).
 
 ### 4.1 Jednopólový vypínač (řazení č. 1)
 
@@ -65,6 +63,8 @@ Pro přehled si v projektu u každého zapojení uveď:
 * Přívodní fáze `L` jde na jednu svorku vypínače č. 1.
 * Druhá svorka vypínače č. 1 vede jako spínaná fáze na svorku `L` svítidla.
 * Vodič `N` jde přímo na svítidlo, vodič `PE` na kostru/ochrannou svorku svítidla.
+
+* <img width="1344" height="756" alt="54673629-6f4f-4ea0-b041-d5abfdfa6bbb" src="https://github.com/user-attachments/assets/a22015b1-fd19-4159-8ca9-ecf0fe74c211" />
 
 **Postup zapojení (řazení č. 1):**
 1. Přiveď napájecí vodiče (`L`, `N`, `PE`) do krabice vypínače nebo přes krabici ke svítidlu podle zvoleného rozvodu.
